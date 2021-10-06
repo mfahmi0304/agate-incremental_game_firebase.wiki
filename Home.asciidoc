@@ -307,7 +307,7 @@ ____
 *_Class Diagram_*
 ____
 
-image:media/image2.png[image,width=623,height=422]
+image:https://github.com/mfahmi0304/agate-incremental_game_firebase/blob/main/classdiagram.jpg[image,width=623,height=422]
 
 [arabic, start=2]
 . {blank}
@@ -317,7 +317,7 @@ ____
 ____
 
 ____
-image:media/image3.png[image,width=623,height=270]
+image:https://github.com/mfahmi0304/agate-incremental_game_firebase/blob/main/activitydiagram.jpg[image,width=623,height=270]
 ____
 
 [arabic, start=5]
